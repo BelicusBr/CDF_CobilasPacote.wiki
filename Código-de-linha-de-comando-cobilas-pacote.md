@@ -1,7 +1,8 @@
-## O projeto e um estudo bem simples e besta para reunir vários arquivos num só arquivo que faz o papel de um pacote.
+## Descrição
+O projeto e um estudo bem simples e besta para reunir vários arquivos num só arquivo que faz o papel de um pacote.
 
-### Linhas de comando
 
+## Linhas de comando
 1. help/ajuda => mostra uma lista de comandos
 2. exit/sair => sair do cmd
 3. clear/limpar => limpar a tela do cmd
